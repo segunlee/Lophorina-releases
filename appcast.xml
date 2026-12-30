@@ -6,6 +6,14 @@
         <description>Lophorina changelog</description>
         <language>en</language>
         <item>
+            <title>1.0.38</title>
+            <pubDate>Wed, 30 Dec 2026 13:56:26 +0900</pubDate>
+            <sparkle:version>39</sparkle:version>
+            <sparkle:shortVersionString>1.0.38</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/segunlee/Lophorina-releases/releases/download/v1.0.38/Lophorina.dmg" length="17577117" type="application/octet-stream" sparkle:edSignature="6ATEW5pRImB2Euf7lpLgG1etQ9aObi6KsKB5iReAyw3ldY6Xugo3cdSN5QCYdiY/Z6KwlxiVpGnhoWzm5pVuDQ=="/>
+        </item>
+        <item>
             <title>1.0.37</title>
             <pubDate>Tue, 29 Dec 2026 17:59:31 +0900</pubDate>
             <sparkle:version>38</sparkle:version>
@@ -20,14 +28,6 @@
             <sparkle:shortVersionString>1.0.36</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/segunlee/Lophorina-releases/releases/download/v1.0.36/Lophorina.dmg" length="17618603" type="application/octet-stream" sparkle:edSignature="bswZgDAAdT2DJwxLns7dB2MnfDc0viZiU5e6YGZeCSbZrkkIsbLkG773pkWZruQKUSruhlJ3yGGC7M4uvK+9Bg=="/>
-        </item>
-        <item>
-            <title>1.0.35</title>
-            <pubDate>Tue, 29 Dec 2026 17:02:34 +0900</pubDate>
-            <sparkle:version>36</sparkle:version>
-            <sparkle:shortVersionString>1.0.35</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/segunlee/Lophorina-releases/releases/download/v1.0.35/Lophorina.dmg" length="17290999" type="application/octet-stream" sparkle:edSignature="boCheEacGZRkh9AwEyknXoz/3cOuNvUNcHS2IVV9zEtxFFRUwuvb77SvRcLkSEXPkgOQb5hKukLYsoeBUGUHBQ=="/>
         </item>
         <item>
             <title>1.0.6</title>
